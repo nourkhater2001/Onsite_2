@@ -356,6 +356,8 @@ textarea
     margin: 20px 0;
     border: none;
     background-color: #e3e2dd;
+    resize: none;
+    border-radius: 15px;
 }
 #contact .btn{
     background-color: #e4b95b;
@@ -386,9 +388,10 @@ textarea
   #navbar img {
     margin-left: 20px;
   }
-  nav ul {
+  
+  /* nav ul {
     margin-right: 20px;
-  }
+  } */
 
   nav ul li a {
     padding: 10px;
@@ -426,7 +429,11 @@ textarea
     #navbar {
       flex-direction: column;
     }
-
+    #nav{
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
     #navbar img {
       margin-bottom: 20px;
     }
@@ -459,6 +466,7 @@ textarea
     }
     #our-menu .items-menu .item-menu {
       margin: 20px 10px;
+      
     }
     #daytime .items-daytime {
       display: block;
